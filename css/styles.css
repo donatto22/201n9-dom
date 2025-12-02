@@ -1,0 +1,12 @@
+.botonClase {
+    color: rgb(185, 179, 248);
+    background-color: rgb(22, 5, 149);
+    border: 0;
+    border-radius: 4px;
+    padding: .4em 1em;
+}
+
+.darkmode {
+    background-color: #1a1a1a;
+    color: #eee;
+}
